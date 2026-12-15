@@ -22,7 +22,7 @@ CHECK:
 4. Blocked spill -> Clear existing cells in Report.
 5. Locale sep -> Use semicolons if region needs."""
 
-output_dir = "/output"
+output_dir = os.sep.join(["", "output"])
 os.makedirs(output_dir, exist_ok=True)
 file_path = output_dir + os.sep + "entry.txt"
 
